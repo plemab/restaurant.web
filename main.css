@@ -1,0 +1,95 @@
+html{
+    height: 100;
+}
+
+
+
+body {
+    background-color: #0a97f6;
+    background-image: url("images/Pasta_2.jpg");
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center; 
+}
+
+
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    width: 1024px;
+}
+
+header {
+    height: 128px;
+    img {
+    width: 170px;
+    height: 170px;
+    }
+    text-align: center;
+
+}
+
+nav {
+    background-color: rgba(14, 14, 14, 0.336);
+    text-align: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+main {
+    height: 400px;
+    text-align: center;
+    margin-top: 80px;
+    padding-left: 240px;
+    padding-right: 240px;
+    p {
+        font-weight: bold;
+    }
+    a {
+        font-weight: bold;
+    }
+
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.537);
+    margin-bottom: 50px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-weight: bolder;
+}
+h1 {
+    font-size: 84px;
+    color: rgb(12, 11, 11);
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+p {
+    font-size: 18px;
+    color: rgb(15, 14, 14);
+    font-family:Arial, Helvetica, sans-serif;
+}
+a {
+    color: rgb(12, 12, 12);
+    font-size: 22px;
+    text-decoration: underline;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 12px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+footer p {
+    font-size: 12px;
+    text-align: center;
+    color: rgb(188, 166, 166)
+    
+}
+
+.maps {
+padding-bottom: 100px;
+}
